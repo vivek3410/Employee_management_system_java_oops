@@ -1,0 +1,7 @@
+Employee ID:123
+Employee Name     :vivek
+Father's Name     :jagan
+Employee Contact  :1234
+Email Information :mamidi@gmail.com
+Employee position :sde
+Employee Salary   :20000
